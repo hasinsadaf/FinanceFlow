@@ -660,18 +660,6 @@ Monitor performance with:
 - **Sentry**: Error tracking and monitoring
 - **Vercel Analytics**: If deployed to Vercel
 
-## 📞 Support
-
-For issues and questions:
-- 📧 Email: support@financeflow.com
-- 🐛 GitHub Issues: [Create an issue](https://github.com/your-repo/issues)
-- 📖 Documentation: [Wiki](https://github.com/your-repo/wiki)
-- 💬 Discussions: [Community discussions](https://github.com/your-repo/discussions)
-
-## 📄 License
-
-This project is licensed under the MIT License - see LICENSE file for details.
-
 ## 🙏 Acknowledgments
 
 - [Next.js](https://nextjs.org) - React framework

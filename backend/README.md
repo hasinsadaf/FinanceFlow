@@ -629,17 +629,6 @@ Check Supabase logs:
 2. Navigate to Logs
 3. Filter by request
 
-## 📞 Support
-
-For issues and questions:
-- 📧 Email: support@financeflow.com
-- 🐛 GitHub Issues: [Create an issue](https://github.com/your-repo/issues)
-- 📖 Documentation: [Wiki](https://github.com/your-repo/wiki)
-
-## 📄 License
-
-This project is licensed under the MIT License - see LICENSE file for details.
-
 ---
 
 **Last Updated**: May 16, 2026

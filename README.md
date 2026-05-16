@@ -2,10 +2,6 @@
 
 A modern, full-stack personal finance management platform for tracking expenses, managing budgets, and visualizing spending patterns. Built with a Next.js backend API and Next.js React frontend using cutting-edge technologies.
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
-![Status](https://img.shields.io/badge/status-Production%20Ready-brightgreen)
-
 ## 🎯 Project Overview
 
 FinanceFlow is a comprehensive financial management solution designed to help users take control of their finances with ease. The application provides real-time expense tracking, budget management, spending analytics, and personalized financial insights.
@@ -600,54 +596,6 @@ Reusable styling classes:
 - `.input` - Form input
 - `.label` - Form label
 
-## 📊 Database Schema
-
-### Tables
-
-#### profiles
-```sql
-- id (UUID, PK)
-- user_id (UUID, FK)
-- name (TEXT)
-- email (TEXT, UNIQUE)
-- password_hash (TEXT)
-- created_at (TIMESTAMP)
-- updated_at (TIMESTAMP)
-```
-
-#### categories
-```sql
-- id (UUID, PK)
-- user_id (UUID, FK)
-- name (TEXT)
-- color (TEXT)
-- created_at (TIMESTAMP)
-```
-
-#### expenses
-```sql
-- id (UUID, PK)
-- user_id (UUID, FK)
-- category_id (UUID, FK)
-- description (TEXT)
-- amount (DECIMAL)
-- date (DATE)
-- created_at (TIMESTAMP)
-- updated_at (TIMESTAMP)
-```
-
-#### budgets
-```sql
-- id (UUID, PK)
-- user_id (UUID, FK)
-- category_id (UUID, FK)
-- monthly_limit (DECIMAL)
-- month (TEXT, YYYY-MM format)
-- created_at (TIMESTAMP)
-- updated_at (TIMESTAMP)
-- UNIQUE: (user_id, category_id, month)
-```
-
 ## 🔧 Troubleshooting
 
 ### Backend Issues
@@ -739,10 +687,6 @@ test: add tests
 chore: maintenance
 ```
 
-## 📄 License
-
-This project is licensed under the MIT License - see LICENSE file for details.
-
 ## 🙏 Acknowledgments
 
 ### Technologies Used
@@ -757,13 +701,6 @@ This project is licensed under the MIT License - see LICENSE file for details.
 - Next.js documentation
 - React ecosystem
 - Open source community
-
-## 📞 Support & Contact
-
-- **Issues**: [GitHub Issues](https://github.com/your-repo/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-repo/discussions)
-- **Email**: support@financeflow.com
-- **Website**: www.financeflow.com
 
 ## 🗺️ Roadmap
 
